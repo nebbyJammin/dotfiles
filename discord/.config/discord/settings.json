@@ -1,7 +1,7 @@
 {
   "SKIP_HOST_UPDATE": true,
   "openH264Enabled": true,
-  "BACKGROUND_COLOR": "#2c2d32",
+  "BACKGROUND_COLOR": "#121214",
   "IS_MAXIMIZED": false,
   "IS_MINIMIZED": false,
   "WINDOW_BOUNDS": {
@@ -11,5 +11,7 @@
     "height": 1396
   },
   "offloadAdmControls": true,
-  "chromiumSwitches": {}
+  "chromiumSwitches": {},
+  "DESKTOP_TTI_HTTP_CDT": true,
+  "DESKTOP_PERF_KEEP_RENDERER_LOG_FILE_OPEN": true
 }
