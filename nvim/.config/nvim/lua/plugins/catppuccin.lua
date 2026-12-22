@@ -3,10 +3,10 @@ return {
   name = "catppuccin",
   priority = 1000,
   opts = {
-    flavour = "auto", -- latte, frappe, macchiato, mocha
+    flavour = "mocha", -- latte, frappe, macchiato, mocha
     background = {    -- :h background
       light = "latte",
-      dark = "macchiato",
+      dark = "mocha",
     },
     transparent_background = true, -- disables setting the background color.
     float = {
