@@ -77,3 +77,9 @@ Mark unconnected interfaces as optional in `/etc/systemd/network/20-<interface>.
 [Link]
 RequiredForOnline=no
 ```
+
+#### Claude code plugins
+
+```
+/plugin install inline-images --marketplace Mechazawa/claude-inline-images
+```
