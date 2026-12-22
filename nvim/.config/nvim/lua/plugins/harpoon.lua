@@ -1,5 +1,5 @@
 return {
-  "ThePrimeagen/harpoon",
+  "13janderson/harpoon2",
   branch = "harpoon2",
   dependencies = {
     "nvim-lua/plenary.nvim",
@@ -24,10 +24,6 @@ return {
     vim.keymap.set("n", "<C-7>", function() harpoon:list():select(7) end)
     vim.keymap.set("n", "<C-8>", function() harpoon:list():select(8) end)
     vim.keymap.set("n", "<C-9>", function() harpoon:list():select(9) end)
-    vim.keymap.set("n", "<C-0>", function() harpoon:list():select(0) end)
-
-    -- Toggle previous & next buffers stored within Harpoon list
-    vim.keymap.set("n", "[a", function() harpoon:list():prev() end)
-    vim.keymap.set("n", "[t", function() harpoon:list():next() end)
+    vim.keymap.set("n", "<C-0>", function() harpoon:list():select(10) end)
   end
 }
